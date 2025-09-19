@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "driver": "pg",
+    "host": "127.0.0.1",
+    "database": "storefront_db",
+    "user": "postgres",
+    "password": "12345678",
+    "port": 5432
+  },
+  "test": {
+    "driver": "pg",
+    "host": "127.0.0.1",
+    "database": "test_db",
+    "user": "postgres",
+    "password": "12345678",
+    "port": 5432
+  },
+  "prod": {
+    "driver": "pg",
+    "host": "your_production_host",
+    "database": "your_production_db_name",
+    "user": "your_production_user",
+    "password": "your_production_password",
+    "port": 5432
+  }
+}
